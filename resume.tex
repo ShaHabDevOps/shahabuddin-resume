@@ -1,0 +1,248 @@
+%-------------------------
+% Resume in LaTeX
+% Author: Shahabuddin Musalman
+% Overleaf compatible
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Shahabuddin Musalman} \\ \vspace{4pt}
+    \small
+    \faPhone\ +977 9707249799 \quad
+    \faEnvelope\ \href{mailto:shahabuddinkhan2059@gmail.com}{shahabuddinkhan2059@gmail.com} \quad
+    \faLinkedin\ \href{https://www.linkedin.com/in/shahabuddin-khan-806748250}{linkedin.com/in/shahabuddin-khan} \quad
+    \faGithub\ \href{https://github.com/ShaHabDevOps}{github.com/ShaHabDevOps} \quad
+    \faMapMarker*\ Kathmandu, Nepal
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{
+DevOps Engineer specializing in end-to-end infrastructure ownership for fintech and banking platforms -- Kubernetes/K3s orchestration, GitOps delivery, and full-stack observability. Sole infrastructure owner for 20+ production microservices spanning core banking, payments, compliance, and merchant management systems, including full-lifecycle cluster builds, CI/CD pipeline design, and a company-wide 21-server infrastructure audit. Seeking a DevOps, Cloud, or Platform Engineering role to drive infrastructure reliability, delivery automation, and observability at scale.
+}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {DevOps Engineer}{}
+      {First Fintech Corporation}{Kathmandu, Nepal}
+      \resumeItemListStart
+        \resumeItem{\textbf{Kubernetes Platform \& GitOps} -- Managed a multi-project K3s cluster (master + worker nodes) with ArgoCD GitOps across 10+ isolated namespaces/projects.}
+        \resumeItem{Rightsized CPU/memory requests-limits for a 22-service microservices platform via canary validation, identifying CPU throttling risk pre-rollout.}
+        \resumeItem{Diagnosed and fixed a critical ArgoCD manifest path misconfiguration (BASE/DEV overlay drift) blocking production sync.}
+        \resumeItem{Resolved cross-origin (CORS) failures via Traefik middleware \texttt{accessControlAllowOriginList} configuration.}
+        \resumeItem{\textbf{CI/CD Engineering} -- Built and audited Jenkins pipelines across 8+ Spring Boot microservices using hash-based change detection, shared-resource locking, and SSH-agent credential isolation.}
+        \resumeItem{Designed Jenkins GitOps pipelines with \texttt{sshagent} Bitbucket integration for automated manifest updates across 20+ services.}
+        \resumeItem{Built parameterized staging/production build pipelines for React/Vite and Angular frontends with nginx reverse proxy integration.}
+        \resumeItem{\textbf{Application Deployments} -- Deployed and stabilized a FastAPI + Next.js RAG chatbot platform (banking sector) with a functional retrieval-augmented chat pipeline.}
+        \resumeItem{Deployed Apache Fineract (Mifos) backend and Angular frontend with dedicated MariaDB and Redis StatefulSet infrastructure.}
+        \resumeItem{Deployed Alfresco Community Edition ECM platform on UAT with full port remapping and credential rotation.}
+        \resumeItem{Deployed a WebRTC SFU media server (LiveKit) with UDP media port exposure and NAT/ICE candidate resolution on bare-metal K3s.}
+        \resumeItem{Deployed and integrated a document management (EDMS) frontend with an external Alfresco backend via a dynamic nginx resolver pattern.}
+        \resumeItem{Handled deployment and infrastructure support for payment gateway services -- Paynow, I-Cash, and Asan Pay.}
+        \resumeItem{Managed backend deployment and release orchestration for the Ewallet mobile wallet service (React Native front-end, Spring Boot back-end).}
+        \resumeItem{Deployed and supported the Decision Engine platform across UAT and Dev environments.}
+        \resumeItem{Maintained system health dashboards and automated container scaling for ASD Smart and the Loyalty Management System.}
+        \resumeItem{\textbf{Infrastructure \& Reliability} -- Resolved a production CrashLoopBackOff incident (Matrix Synapse) via root-cause analysis spanning driver, DB role, and locale misconfiguration.}
+        \resumeItem{Migrated a Redis deployment from a failing Helm chart to native manifests after diagnosing a containerd subPath bug.}
+        \resumeItem{Centralized shared service configuration via a single-source-of-truth ConfigMap pattern across 8 microservices.}
+        \resumeItem{Built a full Infrastructure-as-Code repository (Ansible roles) covering OS baseline, K3s, Docker, Jenkins, Harbor, PostgreSQL, and MySQL provisioning across an 8-server fleet.}
+        \resumeItem{Configured passwordless SSH and a multi-server tmux-based operations workflow across the production fleet.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Android Development Intern}{}
+      {Qtonz Infosoft Pvt. Ltd.}{Rajkot, Gujarat, India}
+      \resumeItemListStart
+        \resumeItem{Developed Android applications using Kotlin and Jetpack Compose following MVVM architecture.}
+        \resumeItem{Implemented features using Room Database, Firebase, Google Maps SDK, LiveData, and Coroutines.}
+        \resumeItem{Collaborated on team projects using GitHub for version control and code reviews.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------KEY PROJECTS-----------
+\section{Key Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Al-Rafidain} -- 21-service K3s platform}{}
+      \resumeItemListStart
+        \resumeItem{Built the full K3s deployment pipeline for 21 services with Harbor registry integration; resolved a critical ArgoCD path misconfiguration and cross-service CORS issues via Traefik middleware; standardized a resource-constrained deploy strategy across worker nodes.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Solidaire Bank} -- full-stack banking infrastructure}{}
+      \resumeItemListStart
+        \resumeItem{Built the cluster from scratch with AML and MMS CI/CD pipelines and resolved a Keycloak TLS/SSL compatibility issue at the database layer.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{MMS (Merchant Management System) \& Econn}}{}
+      \resumeItemListStart
+        \resumeItem{Deployed 8 Java Spring Boot microservices with hash-based CI/CD, Keycloak authentication, and a Vite/React frontend behind an NGINX reverse proxy with staged/prod parameterized builds.}
+        \resumeItem{Provisioned resilient infrastructure supporting host-to-host transaction routing and merchant settlement engines for the Econn connectivity platform.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{AML (Anti-Money Laundering Compliance)}}{}
+      \resumeItemListStart
+        \resumeItem{Delivered full dev/UAT deployment as DevOps engineer including Dockerized backend, Artemis broker configuration, Alfresco Community Edition integration, and a backend login routing fix.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Ghazanfar Bank} -- banking infrastructure deployment}{}
+      \resumeItemListStart
+        \resumeItem{Deployed and maintained banking application infrastructure and CI/CD pipelines as DevOps engineer, consistent with other enterprise client deployments.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Mifos / Fineract} -- core banking platform}{}
+      \resumeItemListStart
+        \resumeItem{Delivered a full K3s deployment (Apache Fineract backend + Angular frontend) with dedicated MariaDB and Redis StatefulSets, and resolved HTTPS/CORS/crash-loop issues in production.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{MPB Chatbot} -- RAG-based support assistant (Maldives Premier Bank)}{}
+      \resumeItemListStart
+        \resumeItem{Deployed a FastAPI backend and Next.js frontend delivering functional retrieval-augmented-generation (RAG) chat in production.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{LiveKit (DHG Supercall)} -- WebRTC media infrastructure}{}
+      \resumeItemListStart
+        \resumeItem{Shipped from Docker POC to production GitOps on K3s, exposing UDP media ports via a LoadBalancer service and configuring node-IP pinning for reliable ICE candidate negotiation, supporting VoIP-based supercalling infrastructure for Doha HealthCare Group (Qatar).}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{EDMS} -- document management system}{}
+      \resumeItemListStart
+        \resumeItem{Deployed a React/Vite frontend via ArgoCD with an NGINX dynamic-resolver proxy pattern integrating an external Alfresco backend.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{TigerBeetle} -- high-throughput financial transactions DB}{}
+      \resumeItemListStart
+        \resumeItem{Deployed on a shared Docker host, resolving kernel-level seccomp restrictions and persistent data-path configuration.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Container \& Orchestration:} Docker, Kubernetes (K3s), Rancher \\
+     \textbf{CI/CD \& GitOps:} Jenkins, ArgoCD, Kustomize, GitHub, Bitbucket \\
+     \textbf{Registry:} Harbor \\
+     \textbf{Infrastructure as Code:} Ansible (roles-based) \\
+     \textbf{Security \& Code Quality:} SonarQube, Trivy \\
+     \textbf{Observability:} Prometheus, Grafana, Loki, Promtail, Jaeger \\
+     \textbf{Networking:} Traefik, NGINX, HAProxy \\
+     \textbf{Databases \& Data Systems:} PostgreSQL, MySQL, MongoDB (Atlas), Redis, ClickHouse, TigerBeetle \\
+     \textbf{Messaging \& Streaming:} Kafka, AKHQ, ActiveMQ Artemis \\
+     \textbf{Storage \& Content:} MinIO, Alfresco \\
+     \textbf{Real-Time Communication:} LiveKit (WebRTC SFU), Matrix (Synapse) \\
+     \textbf{Service Discovery \& Identity:} Consul, Keycloak \\
+     \textbf{Application Frameworks (Deployed):} FastAPI, Uvicorn, Next.js, React, Spring Boot, Angular, Vite \\
+     \textbf{ML / Data Libraries:} PyMongo, sentence-transformers, transformers, PyTorch, OpenAI SDK, scikit-learn, SciPy, NumPy \\
+     \textbf{Languages:} Python, TypeScript, Bash, Groovy, YAML \\
+     \textbf{Operating Systems:} Linux (Ubuntu, CentOS) \\
+     \textbf{Android (Prior):} Kotlin, Jetpack Compose, MVVM, Firebase, Room Database \\
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {B.Tech in Computer Engineering}{}
+      {RK University}{Rajkot, Gujarat, India}
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
