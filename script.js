@@ -79,19 +79,8 @@
         });
     }
 
-    // Follow OS changes only while the user hasn't chosen
-    const schemeQuery = window.matchMedia(
-        "(prefers-color-scheme: light)"
-    );
-
-    schemeQuery.addEventListener?.("change", (event) => {
-
-        try {
-            if (localStorage.getItem("theme")) return;
-        } catch (e) { /* ignore */ }
-
-        applyTheme(event.matches ? "light" : "dark", false);
-    });
+    // Dark is the default; the toggle is the only way to light.
+    // (We deliberately do not follow the OS setting.)
 
 
     /* =====================================================

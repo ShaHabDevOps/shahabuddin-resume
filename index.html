@@ -8,15 +8,11 @@
 
     <script>
         (function () {
+            var theme = "dark";
             try {
-                var saved = localStorage.getItem("theme");
-                var theme = saved || (window.matchMedia(
-                    "(prefers-color-scheme: light)"
-                ).matches ? "light" : "dark");
-                document.documentElement.setAttribute("data-theme", theme);
-            } catch (e) {
-                document.documentElement.setAttribute("data-theme", "dark");
-            }
+                theme = localStorage.getItem("theme") || "dark";
+            } catch (e) { /* private mode */ }
+            document.documentElement.setAttribute("data-theme", theme);
         })();
     </script>
 
