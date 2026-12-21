@@ -19,6 +19,82 @@
 
 
     /* =====================================================
+       0. THEME TOGGLE (iOS-style light / dark)
+    ====================================================== */
+
+    const root = document.documentElement;
+    const themeToggle = $("#themeToggle");
+    const metaThemeColor = document.querySelector(
+        'meta[name="theme-color"]'
+    );
+
+    function applyTheme(theme, persist) {
+
+        const next = theme === "light" ? "light" : "dark";
+
+        root.setAttribute("data-theme", next);
+
+        if (metaThemeColor) {
+            metaThemeColor.setAttribute(
+                "content",
+                next === "light" ? "#f2f4f7" : "#05080c"
+            );
+        }
+
+        if (themeToggle) {
+            const isLight = next === "light";
+
+            themeToggle.setAttribute("aria-pressed", String(isLight));
+            themeToggle.setAttribute(
+                "aria-label",
+                isLight
+                    ? "Switch to dark theme"
+                    : "Switch to light theme"
+            );
+        }
+
+        if (persist) {
+            try {
+                localStorage.setItem("theme", next);
+            } catch (e) { /* private mode */ }
+        }
+    }
+
+    applyTheme(
+        root.getAttribute("data-theme") || "dark",
+        false
+    );
+
+    if (themeToggle) {
+
+        themeToggle.addEventListener("click", () => {
+
+            const current =
+                root.getAttribute("data-theme") || "dark";
+
+            applyTheme(
+                current === "dark" ? "light" : "dark",
+                true
+            );
+        });
+    }
+
+    // Follow OS changes only while the user hasn't chosen
+    const schemeQuery = window.matchMedia(
+        "(prefers-color-scheme: light)"
+    );
+
+    schemeQuery.addEventListener?.("change", (event) => {
+
+        try {
+            if (localStorage.getItem("theme")) return;
+        } catch (e) { /* ignore */ }
+
+        applyTheme(event.matches ? "light" : "dark", false);
+    });
+
+
+    /* =====================================================
        1. BOOT SEQUENCE
     ====================================================== */
 
