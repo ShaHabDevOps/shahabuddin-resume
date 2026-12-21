@@ -1,47 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Shahabuddin Musalman — DevOps Engineer</title>
+
     <meta
         name="description"
-        content="Shahabuddin Musalman — DevOps Engineer building Kubernetes platforms, GitOps pipelines, CI/CD systems and production infrastructure."
+        content="Shahabuddin Musalman — DevOps Engineer building Kubernetes platforms, GitOps pipelines, CI/CD systems and production infrastructure for fintech and banking."
     >
 
+    <meta name="author" content="Shahabuddin Musalman">
     <meta name="theme-color" content="#05070a">
+    <meta name="color-scheme" content="dark">
 
-    <title>Shahabuddin Musalman // DevOps Engineer</title>
+    <!-- Open Graph -->
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shahabuddin Musalman — DevOps Engineer">
+    <meta
+        property="og:description"
+        content="Kubernetes platforms, GitOps delivery, CI/CD automation and production infrastructure for fintech and banking systems."
+    >
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Shahabuddin Musalman — DevOps Engineer">
+    <meta
+        name="twitter:description"
+        content="Kubernetes platforms, GitOps delivery, CI/CD automation and production infrastructure."
+    >
+
+    <!-- Favicon -->
+
+    <link
+        rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305070a'/%3E%3Crect x='1' y='1' width='62' height='62' rx='13' fill='none' stroke='%2345ff9a' stroke-opacity='.45'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='34' font-weight='700' fill='%2345ff9a' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E"
+    >
+
+    <!-- Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
 
     <link rel="stylesheet" href="style.css">
+
+    <!-- Structured data -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shahabuddin Musalman",
+        "jobTitle": "DevOps Engineer",
+        "description": "DevOps Engineer building Kubernetes platforms, GitOps pipelines, CI/CD systems and production infrastructure.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kathmandu",
+            "addressCountry": "Nepal"
+        },
+        "worksFor": {
+            "@type": "Organization",
+            "name": "First Fintech Corporation"
+        },
+        "sameAs": [
+            "https://github.com/ShaHabDevOps",
+            "https://www.linkedin.com/in/shahabuddin-khan-806748250"
+        ]
+    }
+    </script>
+
 </head>
 
 <body>
 
+    <a class="skip-link" href="#main">Skip to content</a>
+
+
     <!-- =========================================================
-         BACKGROUND
+         BOOT SEQUENCE
     ========================================================== -->
 
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
+    <div class="boot" id="boot" aria-hidden="true">
 
-    <div class="grid-background"></div>
+        <div class="boot-inner">
+
+            <div class="boot-logo">
+                S<span>.</span>
+            </div>
+
+            <div class="boot-label">
+                INITIALIZING INFRASTRUCTURE
+            </div>
+
+            <div class="boot-bar">
+                <span id="bootBar"></span>
+            </div>
+
+            <div class="boot-status">
+                <span id="bootText">loading modules</span>
+                <span id="bootPct">0%</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================================
+         CHROME
+    ========================================================== -->
+
+    <div class="scroll-progress" aria-hidden="true">
+        <span id="scrollProgress"></span>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="ambient ambient-three" aria-hidden="true"></div>
+
+    <div class="grid-background" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
 
 
     <!-- =========================================================
          NAVIGATION
     ========================================================== -->
 
-    <header class="site-header">
+    <header class="site-header" id="header">
 
-        <nav class="nav container">
+        <nav class="nav container" aria-label="Primary">
 
             <a href="#top" class="brand">
+
                 <span class="brand-symbol">S</span>
-                <span>SHAHABUDDIN<span class="brand-dot">.</span>DEVOPS</span>
+
+                <span class="brand-name">
+                    SHAHABUDDIN<span class="brand-dot">.</span>DEVOPS
+                </span>
+
             </a>
 
-            <div class="nav-links">
+            <div class="nav-links" id="navLinks">
 
                 <a href="#about">About</a>
                 <a href="#experience">Experience</a>
@@ -50,11 +160,26 @@
 
             </div>
 
-            <div class="nav-status">
+            <div class="nav-side">
 
-                <span class="status-dot"></span>
+                <div class="nav-status">
 
-                <span>SYSTEM ONLINE</span>
+                    <span class="status-dot"></span>
+
+                    <span>SYSTEM ONLINE</span>
+
+                </div>
+
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobileMenu"
+                >
+                    <span></span>
+                    <span></span>
+                </button>
 
             </div>
 
@@ -64,40 +189,105 @@
 
 
     <!-- =========================================================
-         HERO
+         MOBILE MENU
     ========================================================== -->
 
-    <main id="top">
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
 
-        <section class="hero container">
+        <div class="mobile-menu-inner">
+
+            <span class="mobile-menu-label">NAVIGATION</span>
+
+            <a href="#about"><span>01</span> About</a>
+            <a href="#experience"><span>02</span> Experience</a>
+            <a href="#systems"><span>03</span> Systems</a>
+            <a href="#stack"><span>04</span> Stack</a>
+
+            <div class="mobile-menu-foot">
+
+                <a
+                    href="https://github.com/ShaHabDevOps"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >GitHub ↗</a>
+
+                <a
+                    href="https://www.linkedin.com/in/shahabuddin-khan-806748250"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >LinkedIn ↗</a>
+
+                <a href="mailto:shahabuddinkhan2059@gmail.com">Email ↗</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================================
+         MAIN
+    ========================================================== -->
+
+    <main id="main">
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="hero container" id="top">
 
             <div class="hero-left">
 
-                <div class="eyebrow">
+                <div class="eyebrow reveal">
+
                     <span class="prompt-symbol">$</span>
+
                     whoami
+                    <span class="eyebrow-cursor"></span>
+
                 </div>
 
-                <p class="hero-kicker">
-                    DEVOPS ENGINEER / PLATFORM ENGINEERING
+                <p class="hero-kicker reveal">
+
+                    <span class="kicker-prefix">DEVOPS ENGINEER /</span>
+
+                    <span
+                        class="typewriter"
+                        id="roleTypewriter"
+                        data-roles="PLATFORM ENGINEERING|GITOPS DELIVERY|CI/CD AUTOMATION|OBSERVABILITY|INFRASTRUCTURE AS CODE"
+                    >PLATFORM ENGINEERING</span>
+
                 </p>
 
-                <h1>
-                    I BUILD
-                    <span>INFRASTRUCTURE</span>
-                    THAT SURVIVES
+                <h1 class="reveal">
+
+                    I BUILD<br>
+
+                    <span class="gradient-text">INFRASTRUCTURE</span>
+
+                    THAT SURVIVES<br>
+
                     PRODUCTION.
+
                 </h1>
 
-                <p class="hero-description">
+                <p class="hero-description reveal">
+
                     Kubernetes platforms, GitOps delivery, CI/CD automation,
                     observability and production infrastructure for
                     fintech and banking systems.
+
                 </p>
 
-                <div class="hero-actions">
+                <div class="hero-actions reveal">
 
-                    <a href="assets/resume.pdf" download="Shahabuddin-DevOps-Resume.pdf" class="btn btn-primary">
+                    <a
+                        href="assets/resume.pdf"
+                        download="Shahabuddin-DevOps-Resume.pdf"
+                        class="btn btn-primary magnetic"
+                    >
                         Download Resume
                         <span>↓</span>
                     </a>
@@ -106,7 +296,7 @@
                         href="https://github.com/ShaHabDevOps"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="btn btn-secondary"
+                        class="btn btn-secondary magnetic"
                     >
                         GitHub
                         <span>↗</span>
@@ -114,7 +304,7 @@
 
                 </div>
 
-                <div class="hero-meta">
+                <div class="hero-meta reveal">
 
                     <div>
                         <span class="meta-label">LOCATION</span>
@@ -138,13 +328,13 @@
 
             <!-- TERMINAL -->
 
-            <div class="terminal-wrapper">
+            <div class="terminal-wrapper reveal">
 
                 <div class="terminal">
 
                     <div class="terminal-top">
 
-                        <div class="terminal-controls">
+                        <div class="terminal-controls" aria-hidden="true">
                             <span></span>
                             <span></span>
                             <span></span>
@@ -155,6 +345,7 @@
                         </span>
 
                         <span class="terminal-live">
+                            <i></i>
                             LIVE
                         </span>
 
@@ -211,14 +402,13 @@
 
                         <div class="terminal-line terminal-command">
                             <span class="terminal-prompt">$</span>
-                            systemctl status production
+                            <span class="terminal-typed"></span>
+                            <span class="cursor"></span>
                         </div>
 
-                        <div class="terminal-success">
+                        <div class="terminal-success" id="terminalSuccess">
                             ✓ production infrastructure healthy
                         </div>
-
-                        <div class="cursor"></div>
 
                     </div>
 
@@ -235,14 +425,53 @@
 
 
         <!-- =====================================================
+             TECH MARQUEE
+        ====================================================== -->
+
+        <section class="marquee" aria-hidden="true">
+
+            <div class="marquee-track">
+
+                <div class="marquee-group">
+                    <span>KUBERNETES</span><i>✦</i>
+                    <span>ARGOCD</span><i>✦</i>
+                    <span>JENKINS</span><i>✦</i>
+                    <span>HARBOR</span><i>✦</i>
+                    <span>ANSIBLE</span><i>✦</i>
+                    <span>PROMETHEUS</span><i>✦</i>
+                    <span>GRAFANA</span><i>✦</i>
+                    <span>TRAEFIK</span><i>✦</i>
+                    <span>KEYCLOAK</span><i>✦</i>
+                    <span>KAFKA</span><i>✦</i>
+                </div>
+
+                <div class="marquee-group">
+                    <span>KUBERNETES</span><i>✦</i>
+                    <span>ARGOCD</span><i>✦</i>
+                    <span>JENKINS</span><i>✦</i>
+                    <span>HARBOR</span><i>✦</i>
+                    <span>ANSIBLE</span><i>✦</i>
+                    <span>PROMETHEUS</span><i>✦</i>
+                    <span>GRAFANA</span><i>✦</i>
+                    <span>TRAEFIK</span><i>✦</i>
+                    <span>KEYCLOAK</span><i>✦</i>
+                    <span>KAFKA</span><i>✦</i>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
              METRICS
         ====================================================== -->
 
-        <section class="metrics container">
+        <section class="metrics container" aria-label="Key numbers">
 
-            <div class="metric">
+            <div class="metric reveal">
 
-                <span class="metric-number">20+</span>
+                <span class="metric-number" data-count="20" data-suffix="+">0</span>
 
                 <span class="metric-label">
                     Production<br>
@@ -252,9 +481,9 @@
             </div>
 
 
-            <div class="metric">
+            <div class="metric reveal">
 
-                <span class="metric-number">21</span>
+                <span class="metric-number" data-count="21">0</span>
 
                 <span class="metric-label">
                     Service K3s<br>
@@ -264,9 +493,9 @@
             </div>
 
 
-            <div class="metric">
+            <div class="metric reveal">
 
-                <span class="metric-number">10+</span>
+                <span class="metric-number" data-count="10" data-suffix="+">0</span>
 
                 <span class="metric-label">
                     Isolated<br>
@@ -276,7 +505,7 @@
             </div>
 
 
-            <div class="metric">
+            <div class="metric reveal">
 
                 <span class="metric-number">∞</span>
 
@@ -296,7 +525,7 @@
 
         <section id="about" class="section container">
 
-            <div class="section-heading">
+            <div class="section-heading reveal">
 
                 <span class="section-index">01</span>
 
@@ -312,38 +541,50 @@
 
                 <div class="about-main">
 
-                    <p class="large-text">
+                    <p class="large-text reveal">
+
                         I work at the intersection of
                         <span>infrastructure</span>,
                         <span>automation</span> and
                         <span>reliability</span>.
+
                     </p>
 
-                    <p>
+                    <p class="reveal">
+
                         My focus is building and operating production
                         infrastructure where deployments are repeatable,
                         systems are observable and failures are understood
                         instead of feared.
+
                     </p>
 
-                    <p>
+                    <p class="reveal">
+
                         My experience spans Kubernetes/K3s orchestration,
                         GitOps delivery, Jenkins CI/CD, infrastructure
                         automation, networking, databases, observability
                         and application deployment across fintech and
                         banking platforms.
+
                     </p>
 
                 </div>
 
 
-                <div class="about-code">
+                <div class="about-code reveal">
 
                     <div class="code-header">
-                        ENGINEERING_PROFILE.yaml
+
+                        <span>ENGINEERING_PROFILE.yaml</span>
+
+                        <div class="code-dots" aria-hidden="true">
+                            <i></i><i></i><i></i>
+                        </div>
+
                     </div>
 
-                    <pre><span class="code-key">role:</span> <span class="code-value">DevOps Engineer</span>
+                    <pre><code><span class="code-key">role:</span> <span class="code-value">DevOps Engineer</span>
 <span class="code-key">specialization:</span>
   - <span class="code-value">Kubernetes</span>
   - <span class="code-value">GitOps</span>
@@ -356,7 +597,7 @@
   - <span class="code-value">Production</span>
   - <span class="code-value">Fintech</span>
 
-<span class="code-key">mindset:</span> <span class="code-value">automate everything</span></pre>
+<span class="code-key">mindset:</span> <span class="code-value">automate everything</span></code></pre>
 
                 </div>
 
@@ -371,7 +612,7 @@
 
         <section id="experience" class="section container">
 
-            <div class="section-heading">
+            <div class="section-heading reveal">
 
                 <span class="section-index">02</span>
 
@@ -383,13 +624,14 @@
             </div>
 
 
-            <div class="experience-card">
+            <div class="experience-card reveal">
 
                 <div class="experience-top">
 
                     <div>
 
                         <span class="experience-number">
+                            <i class="status-dot"></i>
                             01 / CURRENT
                         </span>
 
@@ -486,7 +728,7 @@
             </div>
 
 
-            <div class="experience-secondary">
+            <div class="experience-secondary reveal">
 
                 <span class="experience-number">
                     PREVIOUS
@@ -518,7 +760,7 @@
 
         <section id="systems" class="section container">
 
-            <div class="section-heading">
+            <div class="section-heading reveal">
 
                 <span class="section-index">03</span>
 
@@ -533,7 +775,7 @@
             <div class="systems-grid">
 
 
-                <article class="system-card featured">
+                <article class="system-card featured spotlight reveal">
 
                     <div class="system-top">
 
@@ -542,6 +784,7 @@
                         </span>
 
                         <span class="system-status">
+                            <i></i>
                             PRODUCTION
                         </span>
 
@@ -569,7 +812,7 @@
                 </article>
 
 
-                <article class="system-card">
+                <article class="system-card spotlight reveal">
 
                     <div class="system-top">
 
@@ -578,6 +821,7 @@
                         </span>
 
                         <span class="system-status">
+                            <i></i>
                             BANKING
                         </span>
 
@@ -604,7 +848,7 @@
                 </article>
 
 
-                <article class="system-card">
+                <article class="system-card spotlight reveal">
 
                     <div class="system-top">
 
@@ -613,6 +857,7 @@
                         </span>
 
                         <span class="system-status">
+                            <i></i>
                             RAG
                         </span>
 
@@ -638,7 +883,7 @@
                 </article>
 
 
-                <article class="system-card">
+                <article class="system-card spotlight reveal">
 
                     <div class="system-top">
 
@@ -647,6 +892,7 @@
                         </span>
 
                         <span class="system-status">
+                            <i></i>
                             WEBRTC
                         </span>
 
@@ -673,7 +919,7 @@
                 </article>
 
 
-                <article class="system-card">
+                <article class="system-card spotlight reveal">
 
                     <div class="system-top">
 
@@ -682,6 +928,7 @@
                         </span>
 
                         <span class="system-status">
+                            <i></i>
                             CORE BANKING
                         </span>
 
@@ -707,7 +954,7 @@
                 </article>
 
 
-                <article class="system-card">
+                <article class="system-card spotlight reveal">
 
                     <div class="system-top">
 
@@ -716,6 +963,7 @@
                         </span>
 
                         <span class="system-status">
+                            <i></i>
                             ECM
                         </span>
 
@@ -741,7 +989,7 @@
                 </article>
 
 
-                <article class="system-card">
+                <article class="system-card spotlight reveal">
 
                     <div class="system-top">
 
@@ -750,12 +998,13 @@
                         </span>
 
                         <span class="system-status">
+                            <i></i>
                             PAYMENTS
                         </span>
 
                     </div>
 
-                    <h3>MMS & Econn</h3>
+                    <h3>MMS &amp; Econn</h3>
 
                     <p class="system-type">
                         MERCHANT MANAGEMENT
@@ -776,7 +1025,7 @@
                 </article>
 
 
-                <article class="system-card">
+                <article class="system-card spotlight reveal">
 
                     <div class="system-top">
 
@@ -785,6 +1034,7 @@
                         </span>
 
                         <span class="system-status">
+                            <i></i>
                             DATA
                         </span>
 
@@ -821,7 +1071,7 @@
 
         <section id="stack" class="section container">
 
-            <div class="section-heading">
+            <div class="section-heading reveal">
 
                 <span class="section-index">04</span>
 
@@ -836,7 +1086,7 @@
             <div class="stack-matrix">
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">01</span>
 
@@ -848,19 +1098,19 @@
                 </div>
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">02</span>
 
                     <div>
-                        <h3>CI/CD & GitOps</h3>
+                        <h3>CI/CD &amp; GitOps</h3>
                         <p>Jenkins · ArgoCD · Kustomize · GitHub · Bitbucket</p>
                     </div>
 
                 </div>
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">03</span>
 
@@ -872,7 +1122,7 @@
                 </div>
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">04</span>
 
@@ -884,7 +1134,7 @@
                 </div>
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">05</span>
 
@@ -896,7 +1146,7 @@
                 </div>
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">06</span>
 
@@ -908,7 +1158,7 @@
                 </div>
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">07</span>
 
@@ -920,7 +1170,7 @@
                 </div>
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">08</span>
 
@@ -932,7 +1182,7 @@
                 </div>
 
 
-                <div class="stack-group">
+                <div class="stack-group reveal">
 
                     <span class="stack-index">09</span>
 
@@ -954,7 +1204,7 @@
 
         <section class="section container">
 
-            <div class="section-heading">
+            <div class="section-heading reveal">
 
                 <span class="section-index">05</span>
 
@@ -966,7 +1216,7 @@
             </div>
 
 
-            <div class="education-card">
+            <div class="education-card reveal">
 
                 <div class="education-year">
                     B.TECH
@@ -991,9 +1241,9 @@
              CONTACT
         ====================================================== -->
 
-        <section class="contact container">
+        <section class="contact container" id="contact">
 
-            <div class="contact-inner">
+            <div class="contact-inner reveal">
 
                 <span class="section-label">
                     CONNECTION REQUEST
@@ -1001,7 +1251,7 @@
 
                 <h2>
                     Let's build something
-                    <span>reliable.</span>
+                    <span class="gradient-text">reliable.</span>
                 </h2>
 
                 <p>
@@ -1013,7 +1263,7 @@
 
                     <a
                         href="mailto:shahabuddinkhan2059@gmail.com"
-                        class="btn btn-primary"
+                        class="btn btn-primary magnetic"
                     >
                         Start a conversation
                         <span>↗</span>
@@ -1023,7 +1273,7 @@
                         href="https://www.linkedin.com/in/shahabuddin-khan-806748250"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="btn btn-secondary"
+                        class="btn btn-secondary magnetic"
                     >
                         LinkedIn
                         <span>↗</span>
@@ -1033,7 +1283,7 @@
                         href="https://github.com/ShaHabDevOps"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="btn btn-secondary"
+                        class="btn btn-secondary magnetic"
                     >
                         GitHub
                         <span>↗</span>
@@ -1057,10 +1307,13 @@
         <div class="container footer-inner">
 
             <div>
+
                 <strong>SHAHABUDDIN<span>.</span>DEVOPS</strong>
+
                 <p>
                     Infrastructure · Automation · Reliability
                 </p>
+
             </div>
 
             <div class="footer-right">
@@ -1071,9 +1324,7 @@
                     ONLINE
                 </span>
 
-                <span>
-                    © 2026
-                </span>
+                <span class="footer-year">© 2026</span>
 
             </div>
 
@@ -1082,7 +1333,17 @@
     </footer>
 
 
+    <!-- =========================================================
+         BACK TO TOP
+    ========================================================== -->
+
+    <button class="to-top" id="toTop" aria-label="Back to top">
+        ↑
+    </button>
+
+
     <script src="script.js"></script>
 
 </body>
+
 </html>
